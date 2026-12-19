@@ -1,0 +1,48 @@
+<resources>
+    <string name="app_name">AI Studio</string>
+    <string name="loading_studio_label">Connecting to AI Studio</string>
+    <string name="error_title_offline">Unable to reach AI Studio</string>
+    <string name="error_subtitle_generic">Check your internet connection and try again. Your session stays intact.</string>
+    <string name="action_retry">Reload page</string>
+    <string name="action_go_home">Return to AI Studio</string>
+    <string name="blocked_domain_message">Blocked external link: %1$s</string>
+    <string name="blocked_unknown_scheme_message">Blocked unsupported link</string>
+    <string name="action_dismiss">Dismiss</string>
+    <string name="cd_error_icon">Connection error illustration</string>
+    <string name="cd_retry_icon">Reload page</string>
+    <string name="cd_home_icon">Return to AI Studio home</string>
+    <string name="cd_loading_progress">Page loading progress</string>
+    <string name="cd_blocked_icon">External link blocked</string>
+
+    <!-- Background Keep-Alive Foreground Service -->
+    <string name="keep_alive_channel_name">Background Session</string>
+    <string name="keep_alive_channel_description">Keeps AI Studio active in the background so your chats and generations never reload.</string>
+    <string name="keep_alive_notification_title">AI Studio is active</string>
+    <string name="keep_alive_notification_text">Running in background to keep your session and responses alive.</string>
+    <string name="keep_alive_action_open">Open</string>
+    <string name="keep_alive_action_stop">Stop</string>
+
+    <!-- Studio Controls Sheet -->
+    <string name="studio_controls_title">AI Studio Controls</string>
+    <string name="studio_controls_subtitle">Native app &amp; background session settings</string>
+    <string name="cd_open_studio_controls">Open AI Studio controls</string>
+    <string name="control_keep_alive_title">Keep running in background</string>
+    <string name="control_keep_alive_subtitle">Prevents Android from pausing or reloading your active session</string>
+    <string name="control_touch_actions_title">Tap to show Branch &amp; Edit</string>
+    <string name="control_touch_actions_subtitle">Reveals hover menus and message options cleanly on touch</string>
+    <string name="control_desktop_mode_title">Desktop workspace layout</string>
+    <string name="control_desktop_mode_subtitle">Full desktop menus, branching tools, and side panels</string>
+    <string name="control_battery_title">Unrestricted battery access</string>
+    <string name="control_battery_subtitle">Recommended so Android never stops background work</string>
+    <string name="status_active">Active</string>
+    <string name="status_paused">Paused</string>
+    <string name="action_back">Back</string>
+    <string name="action_forward">Forward</string>
+    <string name="action_reload">Reload</string>
+    <string name="action_home">Home</string>
+    <string name="action_settings">Open</string>
+    <string name="download_started_message">Saved to Downloads: %1$s</string>
+    <string name="download_failed_message">Could not download file</string>
+    <string name="cd_download_icon">Download status</string>
+    <string name="cd_controls_handle_icon">Studio controls</string>
+</resources>

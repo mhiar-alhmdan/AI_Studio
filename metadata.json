@@ -1,0 +1,6 @@
+{
+  "name": "AI Studio",
+  "description": "Lightweight native Android WebView wrapper for Google AI Studio with strict domain locking, persistent sessions, and file upload support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
